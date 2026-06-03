@@ -19,24 +19,16 @@ Este repositorio contiene el código, datos y resultados del proyecto final del 
 ## Estructura del repositorio
 
 ```
-gr4j-ure/
+Proyecto Final/
 │
-├── data/
-│   └── Datos.csv                  # Serie diaria: Date, P, ETP, Qmm (2007–2019)
 │
-├── notebooks/
-│   ├── proyecto_V3.ipynb          # Pipeline principal: GR4J, Sobol, DE, GLUE
-│   └── Modelo_Hibrido.ipynb       # Modelo híbrido GR4J diferenciable + LSTM
+├── proyecto_v3/                   # Pipeline principal: GR4J, Sobol, DE, GLUE
 │
-├── src/
+├── PINN_LSTM/
 │   ├── gr4j_pinn_lstm.py          # PINN-LSTM para inversión de parámetros
 │   ├── camels_dataset.py          # Clase de dataset adaptada al CSV propio
 │   ├── create_datasets.py         # Preprocesamiento y creación de splits
 │   └── evaluation.py              # Función NSE y visualización de hidrogramas
-│
-├── results/
-│   ├── result.csv                 # Resultados PINN-LSTM (NSE, parámetros)
-│   └── multi_seed_summary.csv     # Repetibilidad PINN-LSTM (10 semillas)
 │
 ├── environment.yml                # Entorno Conda reproducible
 └── README.md
