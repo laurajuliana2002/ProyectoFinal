@@ -1,0 +1,45 @@
+name: gr4j-ure
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Python
+  - python=3.10
+
+  # Cómputo científico
+  - numpy=1.26
+  - pandas=2.2
+  - scipy=1.13
+
+  # Machine learning / deep learning
+  - pytorch=2.3
+  - torchvision
+  - cpuonly                        # reemplazar por pytorch-cuda=12.1 si hay GPU
+
+  # Análisis de sensibilidad
+  - conda-forge::salib=1.5
+
+  # Optimización
+  - conda-forge::scipy             # Differential Evolution vía scipy.optimize
+
+  # Visualización
+  - matplotlib=3.9
+  - seaborn=0.13
+
+  # Preprocesamiento
+  - scikit-learn=1.5
+
+  # Jupyter
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - tqdm=4.66
+
+  # Utilidades
+  - joblib=1.4
+
+  # pip-only (no disponibles en conda)
+  - pip:
+    - torch-summary                # resumen de arquitecturas PyTorch (opcional)
